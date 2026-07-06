@@ -489,7 +489,7 @@ ClinicOps
 ## Clone Repository
 
 ```bash
-git clone https://github.com/BL-Anbu/ClinicOps.git
+https://github.com/BL-Niranjan/ClinicOps.git
 ```
 
 ---
@@ -622,11 +622,7 @@ git push origin feature/new-feature
 
 # 👨‍💻 Author
 
-**Anbarasu A**
-
-- Java Full Stack Developer
-- Spring Boot Developer
-- GitHub: https://github.com/BL-Anbu
+**Niranjan**
 
 ---
 
